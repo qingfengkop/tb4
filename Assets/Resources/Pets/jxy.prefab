@@ -1,0 +1,165 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &4580084821295381036
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: a6600424ce4b55c45aa5edcf88447a30,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -6.3917484
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a6600424ce4b55c45aa5edcf88447a30,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a6600424ce4b55c45aa5edcf88447a30,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 5.9965982
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a6600424ce4b55c45aa5edcf88447a30,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a6600424ce4b55c45aa5edcf88447a30,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a6600424ce4b55c45aa5edcf88447a30,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a6600424ce4b55c45aa5edcf88447a30,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a6600424ce4b55c45aa5edcf88447a30,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a6600424ce4b55c45aa5edcf88447a30,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a6600424ce4b55c45aa5edcf88447a30,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8174624658710000254, guid: a6600424ce4b55c45aa5edcf88447a30,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 9ad309df66681ea4db120e9247aa0fb6, type: 2}
+    - target: {fileID: -6750030512907527152, guid: a6600424ce4b55c45aa5edcf88447a30,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 964f8c3bc7f95bb44b21685b43836166, type: 2}
+    - target: {fileID: -4577261907666722438, guid: a6600424ce4b55c45aa5edcf88447a30,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 23edfc5956eb8194cb27a8d63ba8a608, type: 2}
+    - target: {fileID: -1472491434694999251, guid: a6600424ce4b55c45aa5edcf88447a30,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: dae3d716de5b65347a2d2955db65ed90, type: 2}
+    - target: {fileID: 919132149155446097, guid: a6600424ce4b55c45aa5edcf88447a30,
+        type: 3}
+      propertyPath: m_Name
+      value: jxy
+      objectReference: {fileID: 0}
+    - target: {fileID: 5597389998657742116, guid: a6600424ce4b55c45aa5edcf88447a30,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: caf92e6a2e3eea7479e3db3ae95faba1, type: 2}
+    - target: {fileID: 5628573121826394140, guid: a6600424ce4b55c45aa5edcf88447a30,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: a9da263dc8de3d5438a8edd7c532de01, type: 2}
+    - target: {fileID: 7017305866142638918, guid: a6600424ce4b55c45aa5edcf88447a30,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 606c89258ec494f40865277afccb1962, type: 2}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a6600424ce4b55c45aa5edcf88447a30,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 266778696657021113}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a6600424ce4b55c45aa5edcf88447a30,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -7067911697805467140}
+  m_SourcePrefab: {fileID: 100100000, guid: a6600424ce4b55c45aa5edcf88447a30, type: 3}
+--- !u!1 &3697124551700055933 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: a6600424ce4b55c45aa5edcf88447a30,
+    type: 3}
+  m_PrefabInstance: {fileID: 4580084821295381036}
+  m_PrefabAsset: {fileID: 0}
+--- !u!136 &266778696657021113
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3697124551700055933}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 1.5
+  m_Height: 5
+  m_Direction: 1
+  m_Center: {x: 0, y: 1, z: 0}
+--- !u!114 &-7067911697805467140
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3697124551700055933}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: caaaa3e3cc8236c4884e1ce4c4f7b9d8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  captureName: jxy
+  captureId: 2
+  personalityPool:
+  - Brave
+  - Calm
+  - Timid
+  - Cheerful
+  minAge: 1
+  maxAge: 10
+  basePower: 100
+  powerVariance: 0.2
